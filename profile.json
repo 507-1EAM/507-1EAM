@@ -2,7 +2,7 @@
   "version": 1,
   "login": "507-1EAM",
   "seed": "#EDF3F6",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -17,25 +17,27 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "about"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "I make small CLI utilles and Extensions for browsers",
+    "subtitle": "I build small useful tools",
     "typing": true,
-    "avatarShape": "cookie12",
-    "chips": [
-      {
-        "icon": "location_on",
-        "label": "Earth"
-      }
-    ]
+    "avatarShape": "pill",
+    "chips": []
   },
   "about": {
     "title": "About me",
-    "items": []
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer"
+      },
+      {
+        "icon": "code",
+        "label": "Mostly backend"
+      }
+    ]
   },
   "stack": {
     "title": "Tech stack",
@@ -44,12 +46,12 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "C#"
-          },
-          {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C#"
           }
         ]
       },
@@ -59,30 +61,19 @@
           {
             "icon": "brand:git",
             "label": "Git"
-          },
-          {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
+    "source": "pinned",
     "repos": [
-      "DZIP",
-      "FunPay-Tools-Firefox"
+      "NekoTime",
+      "FunPay-Tools-Firefox",
+      "bad-apple-esp8266"
     ],
-    "overrides": {
-      "pixel-garden": {
-        "text": "FunPay-Tools-Firefox"
-      }
-    },
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -107,7 +98,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/@afterlight_you"
+        "url": "https://t.me/d1x3offc"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/DXEXXxrbu"
       }
     ],
     "variant": "chip",
@@ -119,7 +114,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://D1X3.ddns.net",
+        "url": "https://d1x3.ddns.net",
         "style": "filled"
       },
       {
